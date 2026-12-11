@@ -1,0 +1,20 @@
+All Resistors ½ Watt
+R1 - 330 Ω
+R2 - 3K3 Ω (3,300 Ω)
+R3 - 220 Ω
+R4 - 3K3 Ω (3300 Ω)
+R5 - 470 Ω
+R6 - 100 Ω
+R7 - 220K Ω (220,000 Ω)
+R8 - 22K Ω (22,000 Ω)
+
+Capacitors
+C1 - 10uF Electrolytic Radial 25V
+C2 - 3.3nF Metalized Polyester Film (Mylar)
+C3 - 1nF Metalized Polyester Film (Mylar)
+C4 - 82nF Metalized Polyester Film (Mylar)
+D1 - 1N4004 Diode
+ZD1 - 1N4737A Zener Diode
+Q1 - 2N3904 Transistor
+Q2 - 2N3904 Transistor
+VR1 - 3296W-1-202 (2K Trimpot)

@@ -8,6 +8,7 @@ int numPoints = 7;
 void setup() {
   pinMode(gaugePin, OUTPUT);
   Serial.begin(9600);
+  delay(1000);
 
   // STEP 1: Full-scale hold for 15 seconds
   // Turn your 10k potentiometer now until the needle hits 10,000 RPM
